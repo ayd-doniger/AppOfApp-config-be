@@ -9,7 +9,7 @@ spec:
   source:
     repoURL: https://github.com/ayd-doniger/AppOfApp-config-be.git
     targetRevision: main
-    path: manifests-be
+    path: mainfest-be
 
   destination:
     server: https://kubernetes.default.svc
